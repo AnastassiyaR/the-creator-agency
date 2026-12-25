@@ -7,4 +7,4 @@ RUN yarn install --immutable
 COPY . .
 RUN DATABASE_URL=postgresql://build:build@localhost:5432/build yarn build
 EXPOSE 4000
-CMD ["yarn", "start"]
+CMD ["sh", "-c", "yarn db:init && yarn start"]
