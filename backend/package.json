@@ -1,0 +1,39 @@
+{
+  "name": "the-creator-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "build": "prisma contract emit && tsc",
+    "start": "node dist/app.js",
+    "check": "tsc --noEmit",
+    "db:init": "prisma db init",
+    "db:update": "prisma db update"
+  },
+  "dependencies": {
+    "@prisma/cli-engine": "0.12.5",
+    "@prisma/management-api-sdk": "^1.128.0",
+    "@prisma/orm-family-sql": "~8.0.1",
+    "@prisma/orm-framework": "~8.0.1",
+    "@prisma/orm-postgres": "^8.0.1",
+    "@prisma/orm-target-postgres": "~8.0.1",
+    "@prisma/orm-toolchain": "~8.0.1",
+    "@types/pg": "^8.23.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "prisma": "^8.0.1",
+    "temporal-polyfill": "^1.0.9"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "packageManager": "yarn@4.19.0"
+}

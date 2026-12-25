@@ -1,0 +1,22 @@
+// use prisma-8
+
+capabilities {
+  +postgres16
+  +postgresDriver
+}
+
+model Subscriber {
+  email          String    @id
+  tokenHash      String?
+  tokenExpiresAt DateTime?
+  statusHash     String?
+  lastSentAt     DateTime?
+  confirmedAt    DateTime?
+  createdAt      DateTime  @default(now())
+}
+
+model RateLimit {
+  key         String   @id
+  windowStart DateTime @default(now())
+  hits        Int      @default(1)
+}

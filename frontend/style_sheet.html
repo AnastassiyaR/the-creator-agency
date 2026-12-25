@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The Creator brand colors, typography, and interface styles."
+    />
+    <title>The Creator — Style Sheet</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --cream: #faf6f0;
+        --forest: #1e2b26;
+        --pink: #f744cc;
+        --blush: #ffb8ec;
+        --white: #ffffff;
+        --muted: #59635e;
+        --line: #eadfd8;
+        --placeholder: #f1ece4;
+        --focus: #1e2b26;
+        font-family: "DM Sans", Arial, sans-serif;
+        color: var(--forest);
+        background: var(--cream);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.55;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid var(--focus);
+        outline-offset: 3px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Manrope", "DM Sans", Arial, sans-serif;
+        letter-spacing: -0.045em;
+        line-height: 1.13;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(1.5rem, 3vw, 2rem);
+        font-weight: 800;
+      }
+
+      h2 {
+        margin: 0 0 1.25rem;
+        font-size: clamp(1.6rem, 4vw, 2.25rem);
+        font-weight: 800;
+      }
+
+      h3 {
+        margin: 0 0 0.5rem;
+        font-size: 1.2rem;
+        font-weight: 800;
+      }
+
+      p {
+        margin: 0 0 1rem;
+      }
+
+      .site-header {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        min-height: 5rem;
+        padding: 1rem max(1.5rem, calc((100vw - 1120px) / 2));
+        border-bottom: 1px solid var(--line);
+        background: var(--white);
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 2rem;
+        height: 2rem;
+        place-items: center;
+        border-radius: 50%;
+        background: var(--pink);
+        font-size: 1.25rem;
+        font-weight: 800;
+      }
+
+      .brand-name {
+        font-size: 1rem;
+        font-weight: 800;
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: minmax(12rem, 15rem) minmax(0, 1fr);
+        gap: clamp(2rem, 5vw, 5rem);
+        width: min(1120px, calc(100% - 3rem));
+        margin: 0 auto;
+        padding: 3rem 0 5rem;
+      }
+
+      .contents {
+        align-self: start;
+        position: sticky;
+        top: 2rem;
+      }
+
+      .contents h2 {
+        margin-bottom: 0.75rem;
+        font-size: 1rem;
+        letter-spacing: 0;
+      }
+
+      .contents ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .contents li + li {
+        margin-top: 0.25rem;
+      }
+
+      .contents a {
+        display: block;
+        padding: 0.45rem 0.6rem;
+        border-radius: 0.5rem;
+        color: var(--muted);
+      }
+
+      .contents a:hover {
+        background: var(--blush);
+        color: var(--forest);
+      }
+
+      .intro {
+        max-width: 46rem;
+        margin-bottom: 3rem;
+      }
+
+      .eyebrow {
+        margin-bottom: 0.75rem;
+        color: #806b7a;
+        font-size: 0.7rem;
+        font-weight: 800;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      .section {
+        margin-bottom: 3.75rem;
+        scroll-margin-top: 2rem;
+      }
+
+      .section-description {
+        max-width: 42rem;
+        margin-bottom: 1.5rem;
+        color: var(--muted);
+      }
+
+      .swatches {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+        gap: 1rem;
+      }
+
+      .swatch-card {
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 1rem;
+        background: var(--white);
+      }
+
+      .swatch {
+        min-height: 5rem;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .swatch-copy {
+        padding: 0.75rem;
+      }
+
+      .swatch-name {
+        display: block;
+        font-weight: 800;
+      }
+
+      .swatch-value {
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+
+      .type-samples {
+        display: grid;
+        gap: 1rem;
+        padding: clamp(1rem, 4vw, 2rem);
+        border: 1px solid var(--line);
+        border-radius: 1.25rem;
+        background: var(--white);
+      }
+
+      .display-sample {
+        margin: 0;
+        font-size: clamp(2.5rem, 7vw, 4.5rem);
+        font-weight: 800;
+      }
+
+      .body-sample {
+        max-width: 42rem;
+      }
+
+      .muted-sample {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .button-samples {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 2.75rem;
+        align-items: center;
+        justify-content: center;
+        padding: 0.7rem 1.5rem;
+        border: 1px solid transparent;
+        border-radius: 999px;
+        font: inherit;
+        font-size: 0.85rem;
+        font-weight: 800;
+        cursor: pointer;
+      }
+
+      .button-primary {
+        background: var(--pink);
+        color: var(--forest);
+      }
+
+      .button-secondary {
+        background: var(--blush);
+        color: var(--forest);
+      }
+
+      .button-outline {
+        border-color: var(--forest);
+        background: transparent;
+        color: var(--forest);
+      }
+
+      .form-sample {
+        display: grid;
+        max-width: 30rem;
+        gap: 0.5rem;
+      }
+
+      .form-sample label {
+        font-weight: 700;
+      }
+
+      .form-sample input {
+        min-height: 2.75rem;
+        padding: 0.65rem 0.9rem;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: var(--white);
+        color: var(--forest);
+        font: inherit;
+      }
+
+      .placeholder-sample {
+        display: grid;
+        min-height: 8rem;
+        max-width: 30rem;
+        place-items: center;
+        padding: 1rem;
+        border: 1.5px dashed var(--pink);
+        border-radius: 1.25rem;
+        background: linear-gradient(140deg, var(--placeholder), #f7e9f4);
+        color: var(--muted);
+        text-align: center;
+        font-weight: 700;
+      }
+
+      @media (max-width: 700px) {
+        .layout {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+          padding-top: 2rem;
+        }
+
+        .contents {
+          position: static;
+        }
+
+        .contents ul {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0.25rem;
+        }
+
+        .contents li + li {
+          margin-top: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <h1 class="brand-name">The Creator — Style Sheet</h1>
+    </header>
+
+    <main class="layout">
+      <nav class="contents" aria-label="Style sheet contents">
+        <h2>Contents</h2>
+        <ul>
+          <li><a href="#colors">Color Palette</a></li>
+          <li><a href="#typography">Typography</a></li>
+          <li><a href="#buttons">Buttons</a></li>
+          <li><a href="#forms">Forms and Placeholders</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <section class="intro">
+          <p class="eyebrow">Brand reference</p>
+          <h2>The Creator visual system</h2>
+          <p class="section-description">
+            A playful creative-agency identity built from warm cream surfaces,
+            deep forest typography, vivid pink accents, and generous rounded
+            shapes.
+          </p>
+        </section>
+
+        <section class="section" id="colors">
+          <h2>Color Palette</h2>
+          <p class="section-description">
+            These values match the core theme tokens used throughout the
+            website.
+          </p>
+          <div class="swatches">
+            <article class="swatch-card">
+              <div class="swatch" style="background: var(--cream)"></div>
+              <div class="swatch-copy">
+                <span class="swatch-name">Warm Cream</span>
+                <span class="swatch-value">#FAF6F0</span>
+              </div>
+            </article>
+            <article class="swatch-card">
+              <div class="swatch" style="background: var(--forest)"></div>
+              <div class="swatch-copy">
+                <span class="swatch-name">Forest</span>
+                <span class="swatch-value">#1E2B26</span>
+              </div>
+            </article>
+            <article class="swatch-card">
+              <div class="swatch" style="background: var(--pink)"></div>
+              <div class="swatch-copy">
+                <span class="swatch-name">Neon Pink</span>
+                <span class="swatch-value">#F744CC</span>
+              </div>
+            </article>
+            <article class="swatch-card">
+              <div class="swatch" style="background: var(--blush)"></div>
+              <div class="swatch-copy">
+                <span class="swatch-name">Pastel Pink</span>
+                <span class="swatch-value">#FFB8EC</span>
+              </div>
+            </article>
+            <article class="swatch-card">
+              <div class="swatch" style="background: var(--white)"></div>
+              <div class="swatch-copy">
+                <span class="swatch-name">White</span>
+                <span class="swatch-value">#FFFFFF</span>
+              </div>
+            </article>
+            <article class="swatch-card">
+              <div class="swatch" style="background: var(--muted)"></div>
+              <div class="swatch-copy">
+                <span class="swatch-name">Muted Text</span>
+                <span class="swatch-value">#59635E</span>
+              </div>
+            </article>
+            <article class="swatch-card">
+              <div class="swatch" style="background: var(--line)"></div>
+              <div class="swatch-copy">
+                <span class="swatch-name">Soft Border</span>
+                <span class="swatch-value">#EADFD8</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="typography">
+          <h2>Typography</h2>
+          <p class="section-description">
+            Display headings use a heavy geometric sans-serif stack. Body and
+            interface text use a readable sans-serif with comfortable line
+            spacing.
+          </p>
+          <div class="type-samples">
+            <p class="eyebrow">Heading 1 · Manrope · 800</p>
+            <p class="display-sample">Make good things happen.</p>
+            <h2>Heading 2 — Section title</h2>
+            <h3>Heading 3 — Card title</h3>
+            <p class="body-sample">
+              Standard paragraph text supports the story with clear, friendly
+              copy and an easy reading rhythm.
+            </p>
+            <p class="muted-sample">
+              Muted text is used for supporting details and captions.
+            </p>
+          </div>
+        </section>
+
+        <section class="section" id="buttons">
+          <h2>Buttons</h2>
+          <p class="section-description">
+            Primary actions are pill-shaped and pink; secondary and outline
+            styles keep the same compact, high-contrast treatment.
+          </p>
+          <div class="button-samples">
+            <button class="button button-primary" type="button">
+              Primary action
+            </button>
+            <button class="button button-secondary" type="button">
+              Secondary
+            </button>
+            <button class="button button-outline" type="button">Outline</button>
+          </div>
+        </section>
+
+        <section class="section" id="forms">
+          <h2>Forms and Placeholders</h2>
+          <p class="section-description">
+            Inputs use white surfaces, soft borders, pill corners, and visible
+            focus rings. Media placeholders use a gentle neutral gradient and
+            pink dashed outline.
+          </p>
+          <div class="form-sample">
+            <label for="sample-email">Email address</label>
+            <input
+              id="sample-email"
+              type="email"
+              placeholder="name@example.com"
+            />
+          </div>
+          <div
+            class="placeholder-sample"
+            role="img"
+            aria-label="Sample photo placeholder"
+          >
+            Photo placeholder
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

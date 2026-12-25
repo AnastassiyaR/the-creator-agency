@@ -1,0 +1,30 @@
+{
+  "name": "the-creator-agency",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "motion": "15.0.3",
+    "next": "16.5.3",
+    "next-translate": "3.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "next-translate-plugin": "^3.2.0",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2"
+  },
+  "packageManager": "yarn@4.19.0"
+}

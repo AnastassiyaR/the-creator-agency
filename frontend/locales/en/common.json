@@ -1,0 +1,374 @@
+{
+  "brand": {
+    "name": "The Creator"
+  },
+  "metadata": {
+    "title": "The Creator — Creative Agency",
+    "description": "We help creators and brands find their voice, grow their audience, and make their next big idea happen."
+  },
+  "nav": {
+    "partners": "Partners",
+    "howWeWork": "How we Work",
+    "reviews": "Review",
+    "charity": "Charity",
+    "join": "Join The Creator",
+    "mainLabel": "Main navigation",
+    "footerLabel": "Footer navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "admin": "Admin demo"
+  },
+  "email": {
+    "success": "Almost done! Check your inbox to confirm your email.",
+    "confirmed": "Stay tuned!",
+    "label": "Your email address",
+    "placeholder": "Enter your email",
+    "join": "Join",
+    "checking": "Checking…",
+    "errors": {
+      "invalidFormat": "Please enter a valid email address.",
+      "invalidDomain": "This domain can’t receive email. Please check for typos.",
+      "disposable": "Please use a permanent email address.",
+      "server": "Something went wrong. Please try again.",
+      "tooMany": "Too many attempts. Please try again in an hour."
+    }
+  },
+  "footer": {
+    "title": "We are waiting for you to contact us",
+    "description": "You can write to us at any time and get an instant response."
+  },
+  "home": {
+    "hero": {
+      "title": "Spark your brand's",
+      "highlight": "imaginative",
+      "end": "flair with us",
+      "description": "Our team combines strategy, design, and technology to breathe life into your brand. Collaborate with us to leave a lasting impression on your audience."
+    },
+    "partners": {
+      "title": "Contact us today to explore partnership",
+      "highlight": "opportunities!",
+      "heading": "Partners:",
+      "description": "Our creative agency forms strong partnerships with diverse businesses, from startups to global brands, based on trust, respect, and a shared vision for success.",
+      "explore": "Explore our partners",
+      "scrollLeft": "Scroll partner cards left",
+      "scrollRight": "Scroll partner cards right",
+      "date": "2024 — TODAY"
+    },
+    "problem": {
+      "title": "Making it big on any Platform is tougher than you think",
+      "photo": "Photo Placeholder: creator finding their next big idea"
+    },
+    "solution": {
+      "title": "We do it for you. No more struggling to grow on any Platform",
+      "lead": "Work with our expert strategists, writers, editors, and producers to create content that transforms your content.",
+      "detail": "No managing a team of freelancers or spending countless hours trying to master all the skillsets Platform requires — all you need is The Creator."
+    },
+    "step": {
+      "process": "OUR PROCESS"
+    },
+    "testimonials": {
+      "eyebrow": "Good things from good people",
+      "firstTitle": "We've taught",
+      "creatorCount": "over 3,000 creators how to",
+      "grow": "grow on any Platform",
+      "secondTitle": "Now we",
+      "canDo": "can do",
+      "end": "it for you",
+      "heading": "See what our favourite clients write about us:",
+      "previous": "Previous reviews",
+      "next": "Next reviews"
+    },
+    "charity": {
+      "events": "We've participated in events for children's education, health initiatives, and disaster relief. We're dedicated to ongoing engagement and exploring new opportunities.",
+      "eyebrow": "Making good things happen",
+      "title": "Charity",
+      "description": "Our creative agency supports charities globally, using our skills in branding, marketing, and social media to make a positive impact on local communities and raise awareness about important causes.",
+      "link": "Our community work"
+    }
+  },
+  "partner": {
+    "name": {
+      "northstar": "Northstar Studio",
+      "sundaySupply": "Sunday Supply",
+      "goodEdit": "The Good Edit",
+      "morrowBeauty": "Morrow Beauty",
+      "openHouse": "Open House",
+      "studioFlora": "Studio Flora"
+    },
+    "category": {
+      "brandStrategy": "Brand strategy",
+      "contentDesign": "Content design",
+      "creatorGrowth": "Creator growth",
+      "socialCampaign": "Social campaign",
+      "videoProduction": "Video production"
+    },
+    "description": {
+      "northstar": "A clearer point of view turned an engaged community into a thriving creative business.",
+      "sundaySupply": "A thoughtful visual system helped a homeware label become a daily source of inspiration.",
+      "goodEdit": "A new channel strategy made every video feel unmistakably true to its creator.",
+      "morrowBeauty": "A playful launch campaign brought a new skincare community together.",
+      "openHouse": "Human stories and a consistent publishing rhythm put this local brand on the map.",
+      "studioFlora": "A warm, recognizable feed transformed first-time visitors into loyal customers."
+    },
+    "metric": {
+      "northstar": "+184% engagement",
+      "sundaySupply": "3.2M monthly views",
+      "goodEdit": "+62K subscribers",
+      "morrowBeauty": "4.8× reach",
+      "openHouse": "1.1M video views",
+      "studioFlora": "+91% saves"
+    }
+  },
+  "platform": {
+    "youtube": "YouTube",
+    "instagram": "Instagram",
+    "pinterest": "Pinterest",
+    "twitter": "Twitter"
+  },
+  "review": {
+    "name": {
+      "john": "John Li",
+      "amanda": "Amanda Steen",
+      "nicholas": "Nicholas Love",
+      "maya": "Maya Chen",
+      "elliot": "Elliot James"
+    },
+    "role": {
+      "northstar": "Founder, Northstar Studio",
+      "amanda": "Lifestyle creator",
+      "sundaySupply": "Creative director, Sunday Supply",
+      "morrowBeauty": "Founder, Morrow Beauty",
+      "elliot": "Video creator"
+    },
+    "quote": {
+      "john": "The Creator helped us find the story we had been trying to tell for years. Everything feels more intentional now.",
+      "amanda": "I finally have a plan that feels like me. The team made the whole process clear, collaborative, and genuinely fun.",
+      "nicholas": "Our visuals have a new kind of consistency, and our audience noticed straight away. Such a thoughtful team.",
+      "maya": "From first brainstorm to launch day, they understood our community and made the campaign feel effortless.",
+      "elliot": "I came away with a practical roadmap and the confidence to make bigger, better work. Could not recommend them more."
+    }
+  },
+  "step": {
+    "research": {
+      "title": "Research & Analysis",
+      "text": "Our research-driven approach gets to know your industry, competitors, and audience. We use those insights to build a strategy with a real point of view.",
+      "image": "Photo Placeholder: strategist with magnifying glass"
+    },
+    "concept": {
+      "title": "Concept development",
+      "text": "With a clear brief in hand, our creative team explores ideas for your campaign. We share concepts early, invite your feedback, and refine them together.",
+      "image": "Photo Placeholder: creator developing ideas"
+    },
+    "design": {
+      "title": "Design and execution",
+      "text": "Once the direction feels right, our designers and producers bring it to life — from visual assets and copy to polished multimedia content.",
+      "image": "Photo Placeholder: designer at work"
+    }
+  },
+  "ui": {
+    "photoHand": "Hand photo placeholder",
+    "social": {
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "linkedin": "LinkedIn"
+    }
+  },
+  "partners": {
+    "hero": {
+      "eyebrow": "Good company, great work",
+      "title": "Better things happen",
+      "highlight": "together",
+      "description": "Meet a few of the thoughtful brands and creators we've been lucky enough to work alongside."
+    },
+    "filter": {
+      "label": "Filter partners by platform",
+      "all": "All"
+    },
+    "caseStudy": "View case study",
+    "empty": "No projects match that platform yet.",
+    "photoCampaign": "Photo Placeholder: {{name}} campaign"
+  },
+  "caseStudy": {
+    "back": "← All partners",
+    "title": "{{name}}: making the",
+    "highlight": "next move",
+    "photo": "Photo Placeholder: {{name}} case study",
+    "result": "The result",
+    "resultDescription": "A focused creative partnership built around an idea worth sharing.",
+    "brief": "The brief",
+    "briefTitle": "Make the brand's next chapter feel unmistakably its own.",
+    "briefDescription": "Together, we shaped a plan that connected a confident brand story with meaningful, useful content.",
+    "whatWeDid": "What we did",
+    "whatWeDidTitle": "Strategy, creativity, and a little bit of magic.",
+    "whatWeDidDescription": "We brought the right people around the table, made space for fresh ideas, and built a practical content system designed to grow with the team.",
+    "explore": "Explore all partners"
+  },
+  "work": {
+    "hero": {
+      "eyebrow": "Thoughtful from day one",
+      "title": "A good process makes",
+      "highlight": "great work",
+      "description": "Clear steps, kind people, and a little creative magic. Here's how we turn your next big idea into something real."
+    },
+    "team": {
+      "eyebrow": "A team in your corner",
+      "title": "Small enough to care. Big enough to make it happen.",
+      "description": "Every project is led by a dedicated strategist and supported by the right mix of creative thinkers, designers, writers, and producers. You'll always know who's doing what — and why.",
+      "photo": "Photo Placeholder: creative team collaborating"
+    },
+    "faq": {
+      "eyebrow": "A few helpful answers",
+      "title": "Frequently asked questions",
+      "question1": "Who do you work with?",
+      "answer1": "We partner with independent creators, ambitious small businesses, and established teams who want to make a bigger impact online.",
+      "question2": "How do projects usually get started?",
+      "answer2": "We start with a friendly discovery call, then shape a proposal around your goals, audience, timeline, and the kind of support you need.",
+      "question3": "Can you help with just one platform?",
+      "answer3": "Absolutely. We can focus on one channel or build a connected strategy across the platforms that make sense for your audience.",
+      "question4": "How long does a typical project take?",
+      "answer4": "Most focused projects take four to eight weeks. Ongoing content partnerships are planned in monthly cycles."
+    },
+    "stage": {
+      "1": {
+        "title": "Get to know you",
+        "time": "Week 01",
+        "text": "We listen, ask good questions, and get clear on your goals and audience."
+      },
+      "2": {
+        "title": "Find the big idea",
+        "time": "Weeks 02–03",
+        "text": "Research and creative direction give us a thoughtful plan to move forward with."
+      },
+      "3": {
+        "title": "Make it happen",
+        "time": "Weeks 04–06",
+        "text": "We build, write, design, and check in with you at every important milestone."
+      },
+      "4": {
+        "title": "Launch & learn",
+        "time": "Ongoing",
+        "text": "Your work goes out into the world. We learn from the response and keep growing."
+      }
+    }
+  },
+  "reviews": {
+    "hero": {
+      "eyebrow": "Nice words from lovely people",
+      "title": "Our favourite kind of",
+      "highlight": "feedback",
+      "description": "Real stories from our mock community of creators and brands. Filter by project type or add your own review to this local demo."
+    },
+    "filter": {
+      "label": "Filter reviews by project type",
+      "all": "All"
+    },
+    "form": {
+      "eyebrow": "Your turn",
+      "title": "Leave a review",
+      "description": "This frontend-only form adds your review to the page state. It is not sent to a server.",
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "project": "Project type",
+      "experience": "Your experience",
+      "experiencePlaceholder": "Tell us what working together was like...",
+      "submit": "Submit review",
+      "thankYou": "Thank you — your review has been added to this local preview.",
+      "community": "Community member"
+    },
+    "rating": "{{rating}} out of 5 stars"
+  },
+  "charity": {
+    "hero": {
+      "eyebrow": "Good work beyond the brief",
+      "title": "Creativity can make a",
+      "highlight": "difference",
+      "description": "We share our time, ideas, and creative skills with people doing good things in their communities."
+    },
+    "promise": {
+      "eyebrow": "Our community promise",
+      "title": "Small actions. Shared with care.",
+      "description": "We believe a creative business can be a positive part of its community. Each year, our team sets aside time to support causes that help people learn, connect, and build a brighter future.",
+      "link": "Partner with us",
+      "photo": "Photo Placeholder: community creative workshop"
+    },
+    "metric": {
+      "projects": "community projects supported",
+      "hours": "volunteer hours shared",
+      "causes": "local causes connected"
+    },
+    "causes": {
+      "eyebrow": "Where we lend a hand",
+      "title": "Our community focus"
+    },
+    "reports": {
+      "eyebrow": "A few moments together",
+      "title": "Community photo reports"
+    },
+    "cause": {
+      "creative": "Creative futures",
+      "creativeDetail": "Workshops and mentorship for young people finding their voice.",
+      "care": "Community care",
+      "careDetail": "Creative support for organizations building stronger local communities.",
+      "green": "A greener world",
+      "greenDetail": "Helping environmental groups share stories that inspire action."
+    },
+    "report": {
+      "1": "Young creators workshop",
+      "2": "Community garden day",
+      "3": "Ideas for a brighter future",
+      "photo": "Photo Placeholder: {{label}}"
+    }
+  },
+  "admin": {
+    "hero": {
+      "eyebrow": "Local UI concept",
+      "title": "Admin",
+      "highlight": "dashboard",
+      "description": "A static preview of a future admin view. No leads or reviews are connected to a backend."
+    },
+    "banner": "Demo data only · This dashboard is a frontend placeholder and does not store or receive submissions.",
+    "stat": {
+      "leads": "Incoming leads",
+      "reviews": "Reviews to check",
+      "projects": "Active projects"
+    },
+    "leads": {
+      "title": "Incoming leads"
+    },
+    "reviews": {
+      "title": "Recent reviews",
+      "needsReview": "Needs review"
+    },
+    "table": {
+      "name": "Name",
+      "email": "Email",
+      "interest": "Interested in",
+      "received": "Received",
+      "status": "Status",
+      "reviewer": "Reviewer",
+      "project": "Project",
+      "submitted": "Submitted"
+    },
+    "interest": {
+      "creatorGrowth": "Creator growth",
+      "brandStrategy": "Brand strategy",
+      "socialCampaign": "Social campaign"
+    },
+    "lead": {
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "dec18": "Dec 18",
+      "dec19": "Dec 19",
+      "new": "New",
+      "inReview": "In review",
+      "contacted": "Contacted"
+    },
+    "review": {
+      "name": {
+        "jamie": "Jamie Rivera",
+        "robin": "Robin Patel",
+        "alex": "Alex Morgan"
+      }
+    }
+  }
+}
