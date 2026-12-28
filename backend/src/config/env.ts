@@ -8,6 +8,7 @@ function required(name: string): string {
 
 export const env = {
   port: Number(process.env.PORT ?? 4000),
+  metricsPort: Number(process.env.METRICS_PORT ?? 9464),
   trustProxy: Number(process.env.TRUST_PROXY ?? 1),
   databaseUrl: required("DATABASE_URL"),
   appUrl: required("APP_URL"),
