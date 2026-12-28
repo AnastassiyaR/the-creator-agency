@@ -11,6 +11,7 @@ API for email signup with double opt-in: a visitor is confirmed only after using
 - **ORM:** Prisma 8
 - **Email:** Brevo API
 - **Email checks:** Rapid Email Verifier
+- **Monitoring:** Prometheus and Grafana
 - **Package manager:** Yarn 4.19
 
 ## Structure
@@ -30,7 +31,8 @@ Requests flow: routes → controllers → services → entity.
 │   ├── types/               # Shared types
 │   └── utils/               # Token creation and hashing
 ├── .env.example
-├── docker-compose.yml       # PostgreSQL and backend
+├── monitoring/              # Prometheus and Grafana settings
+├── docker-compose.yml       # PostgreSQL, backend, Prometheus, Grafana
 ├── Dockerfile
 └── prisma.config.ts
 ```
@@ -75,6 +77,8 @@ To run the database and backend together in Docker instead, fill in `.env` and r
 | `EMAIL_FROM` | Yes | | Verified sender address |
 | `APP_URL` | Yes | | Public address of the frontend, used in the email link |
 | `PORT` | No | `4000` | Server port |
+| `METRICS_PORT` | No | `9464` | Port for `/metrics` |
+| `GRAFANA_ADMIN_PASSWORD` | No | `admin` | Grafana password on first start (Docker Compose only) |
 | `TRUST_PROXY` | No | `1` | Number of proxies in front of the server |
 | `BREVO_API_URL` | No | Brevo's send endpoint | Override for the email API |
 | `EMAIL_VERIFIER_URL` | No | Rapid Email Verifier | Override for the address check |
@@ -148,6 +152,33 @@ erDiagram
         integer hits
     }
 ```
+
+## Monitoring
+
+The backend counts its requests and publishes the numbers at `/metrics` on a separate port. Prometheus collects them every 15 seconds, and Grafana shows them as a dashboard.
+
+```text
+backend :9464/metrics  ←  Prometheus  ←  Grafana
+```
+
+1. Set `GRAFANA_ADMIN_PASSWORD` in `.env`.
+2. Run `docker compose up --build`.
+3. Open <http://localhost:3001>, sign in as `admin`, then open **Dashboards → Backend**.
+
+| Panel | Shows |
+| --- | --- |
+| Backend health | Whether Prometheus can reach the backend |
+| Uptime | Time since the last restart |
+| Memory | Memory used by the backend |
+| Requests per second | Traffic by route and status code |
+| Server errors (5xx) per second | Failed requests |
+| Response time (95th percentile) | 95% of requests are faster than this (events stream excluded) |
+
+Limits:
+
+- Only the backend is monitored, not the frontend or the database.
+- Logs are not shown in Grafana. Read them with `docker compose logs backend`.
+- No alerts are sent.
 
 ## Deployment Notes
 
